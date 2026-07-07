@@ -1,0 +1,7 @@
+,RMSE,MAE,R²
+Random Forest,0.3428,0.1734,0.9994
+XGBoost,0.6031,0.1785,0.998
+LightGBM,0.6716,0.2128,0.9976
+Gradient Boosting,0.2551,0.1491,0.9996
+Ridge Regression,2.5311,1.6823,0.9653
+Ensemble (RF+XGB+LGBM),0.465,0.1499,0.9988
